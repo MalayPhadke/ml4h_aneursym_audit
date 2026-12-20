@@ -7,3 +7,4 @@ legacy_outputs/
 .venv/
 *.egg-info/
 outputs_repro/
+.DS_Store

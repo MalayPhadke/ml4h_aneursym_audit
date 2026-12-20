@@ -25,4 +25,11 @@ preferred-citation:
       value: "arXiv:2611.31096"
       description: arXiv preprint
   url: "https://arxiv.org/abs/2611.31096"
-  notes: "Machine Learning for Health (ML4H) 2026, Findings Track"
+  notes: "6th Machine Learning for Health Symposium (ML4H 2026), Findings Track, Sydney, Australia, December 6-7, 2026"
+  conference:
+    name: "6th Machine Learning for Health Symposium (ML4H 2026)"
+    city: Sydney
+    country: AU
+    date-start: 2026-12-06
+    date-end: 2026-12-07
+    website: "https://ml4h.ahli.cc/"
