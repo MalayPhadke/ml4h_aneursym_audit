@@ -1,13 +1,13 @@
 # Leakage-Safe Auditing of Attribution-Driven Data Curation in Medical Imaging
 
 [![arXiv](https://img.shields.io/badge/arXiv-2611.31096-b31b1b.svg)](https://arxiv.org/abs/2611.31096)
-![ML4H 2026](https://img.shields.io/badge/ML4H%202026-Findings%20Track-2F5597.svg)
+[![ML4H 2026](https://img.shields.io/badge/ML4H%202026-Findings%20Track-2F5597.svg)](https://ml4h.ahli.cc/)
 [![Poster](https://img.shields.io/badge/Poster-PNG-0F2847.svg)](poster/ML4H2026_poster.png)
 [![Paper PDF](https://img.shields.io/badge/Paper-PDF-555555.svg)](paper/ML4H2026_leakage_safe_attribution_audit.pdf)
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 
 **Malay Phadke, Akshay Gokhale** · Sardar Patel Institute of Technology, Mumbai, India
-*Machine Learning for Health (ML4H) 2026, Findings Track*
+*6th Machine Learning for Health Symposium (ML4H 2026), Findings Track* · Sydney, Australia, December 6–7, 2026 · held immediately before NeurIPS 2026
 
 > **TL;DR:** Detecting corrupted training data does not guarantee that deleting it improves the model.
 > In a CTA intracranial-aneurysm pipeline, we found 232 positive patches that are all-zero arrays (genuine corruption).
@@ -26,6 +26,7 @@
 | 📄 Paper (arXiv) | <https://arxiv.org/abs/2611.31096> |
 | 📑 Camera-ready PDF | [`paper/ML4H2026_leakage_safe_attribution_audit.pdf`](paper/ML4H2026_leakage_safe_attribution_audit.pdf) |
 | 🖼️ Poster | [`poster/ML4H2026_poster.png`](poster/ML4H2026_poster.png) · editable [`.pptx`](poster/ML4H2026_poster.pptx) |
+| 🌐 Symposium | [ML4H 2026](https://ml4h.ahli.cc/) (6th ML4H Symposium, Sydney) |
 | 🔁 Reproduce all tables (CPU only, no data needed) | `bash reproduce_tables.sh` |
 
 ## The question: three claims, tested separately
@@ -192,7 +193,7 @@ If you use this code or build on the audit, please cite:
   year          = {2026},
   eprint        = {2611.31096},
   archivePrefix = {arXiv},
-  note          = {Machine Learning for Health (ML4H) 2026, Findings Track},
+  note          = {6th Machine Learning for Health Symposium (ML4H 2026), Findings Track, Sydney, Australia},
   url           = {https://arxiv.org/abs/2611.31096}
 }
 ```
